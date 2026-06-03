@@ -12,7 +12,7 @@ namespace TicTacToe.Infrastructure
 
         internal TcpConnection(Socket socket)
         {
-            this.Socket = socket;
+            Socket = socket;
             Stream = new NetworkStream(socket, true);
         }
     }

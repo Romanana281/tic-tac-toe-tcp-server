@@ -32,7 +32,23 @@ namespace TicTacToe.Infrastructure
 
         public async Task Stop()
         {
+            _isRunning = false;
+            Console.WriteLine("Stopping server...");
 
+            _serverSocket.Close();
+
+            _connectionManager.RemoveAll(connection =>
+            {
+                try
+                {
+                    connection.Stream.Close();
+                    connection.Socket.Close();
+                }
+                catch (Exception ex)
+                {
+                    Console.WriteLine($"Error closing client: {ex.Message}");
+                }
+            });
         }
 
         private async Task AcceptClients()

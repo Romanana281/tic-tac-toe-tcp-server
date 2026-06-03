@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TicTacToe.Server")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+028e4d8603d390bb27f3b3a4506cf0adf1c4aa9d")]
 [assembly: System.Reflection.AssemblyProductAttribute("TicTacToe.Server")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TicTacToe.Server")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

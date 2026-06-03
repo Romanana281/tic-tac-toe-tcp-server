@@ -13,3 +13,4 @@
 /Users/romanmohnev/С#/TicTacToeOnline/TicTacToe.Infrastructure/bin/Debug/net9.0/TicTacToe.Core.pdb
 /Users/romanmohnev/С#/TicTacToeOnline/TicTacToe.Infrastructure/obj/Debug/net9.0/TicTacToe.Infrastructure.csproj.AssemblyReference.cache
 /Users/romanmohnev/С#/TicTacToeOnline/TicTacToe.Infrastructure/obj/Debug/net9.0/TicTacTo.1793E72A.Up2Date
+/Users/romanmohnev/С#/TicTacToeOnline/TicTacToe.Infrastructure/obj/Debug/net9.0/TicTacToe.Infrastructure.sourcelink.json

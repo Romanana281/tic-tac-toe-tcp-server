@@ -80,20 +80,11 @@ namespace TicTacToe.Infrastructure
             try
             {
                 var stream = client.Stream;
-                var buffer = new byte[1024];
 
                 while (_isRunning)
                 {
-                    int bytesRead = await stream.ReadAsync(buffer);
-
-                    if (bytesRead == 0)
-                    {
-                        Console.WriteLine($"Client {client.Id} disconnected");
-                        break;
-                    }
-
-                    string message = Encoding.UTF8.GetString(buffer, 0, bytesRead);
-
+                    byte[] requestData = Encoding.UTF8.GetBytes("test");
+                    await stream.WriteAsync(requestData);
                 }
             }
             catch (Exception ex)

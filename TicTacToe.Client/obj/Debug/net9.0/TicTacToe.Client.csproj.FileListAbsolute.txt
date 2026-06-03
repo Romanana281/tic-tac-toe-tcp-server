@@ -1,0 +1,15 @@
+/Users/romanmohnev/С#/TicTacToeOnline/TicTacToe.Client/bin/Debug/net9.0/TicTacToe.Client
+/Users/romanmohnev/С#/TicTacToeOnline/tictactoe.client/bin/Debug/net9.0/TicTacToe.Client.deps.json
+/Users/romanmohnev/С#/TicTacToeOnline/tictactoe.client/bin/Debug/net9.0/TicTacToe.Client.runtimeconfig.json
+/Users/romanmohnev/С#/TicTacToeOnline/TicTacToe.Client/bin/Debug/net9.0/TicTacToe.Client.dll
+/Users/romanmohnev/С#/TicTacToeOnline/TicTacToe.Client/bin/Debug/net9.0/TicTacToe.Client.pdb
+/Users/romanmohnev/С#/TicTacToeOnline/TicTacToe.Client/obj/Debug/net9.0/TicTacToe.Client.GeneratedMSBuildEditorConfig.editorconfig
+/Users/romanmohnev/С#/TicTacToeOnline/TicTacToe.Client/obj/Debug/net9.0/TicTacToe.Client.AssemblyInfoInputs.cache
+/Users/romanmohnev/С#/TicTacToeOnline/TicTacToe.Client/obj/Debug/net9.0/TicTacToe.Client.AssemblyInfo.cs
+/Users/romanmohnev/С#/TicTacToeOnline/TicTacToe.Client/obj/Debug/net9.0/TicTacToe.Client.csproj.CoreCompileInputs.cache
+/Users/romanmohnev/С#/TicTacToeOnline/TicTacToe.Client/obj/Debug/net9.0/TicTacToe.Client.sourcelink.json
+/Users/romanmohnev/С#/TicTacToeOnline/TicTacToe.Client/obj/Debug/net9.0/TicTacToe.Client.dll
+/Users/romanmohnev/С#/TicTacToeOnline/TicTacToe.Client/obj/Debug/net9.0/refint/TicTacToe.Client.dll
+/Users/romanmohnev/С#/TicTacToeOnline/TicTacToe.Client/obj/Debug/net9.0/TicTacToe.Client.pdb
+/Users/romanmohnev/С#/TicTacToeOnline/tictactoe.client/obj/Debug/net9.0/TicTacToe.Client.genruntimeconfig.cache
+/Users/romanmohnev/С#/TicTacToeOnline/tictactoe.client/obj/Debug/net9.0/ref/TicTacToe.Client.dll

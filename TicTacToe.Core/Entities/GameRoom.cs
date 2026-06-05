@@ -6,9 +6,9 @@ namespace TicTacToe.Core.Entities
     {
         public Guid Id { get; } = Guid.NewGuid();
 
-        public required Player Player1 { get; set; }
+        public Player? Player1 { get; set; }
 
-        public required Player Player2 { get; set; }
+        public Player? Player2 { get; set; }
 
         public required Board Board { get; set; }
 

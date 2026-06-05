@@ -8,7 +8,7 @@ namespace TicTacToe.Core.Entities
 
         public string Name { get; set; } = "Unknow";
 
-        public PlayerSymbol? Symbol { get; set; }
+        public CellType Symbol { get; set; }
 
         public int Rating { get; set; } = 0;
 

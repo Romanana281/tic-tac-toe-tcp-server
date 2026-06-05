@@ -1,5 +1,4 @@
-﻿using System.Threading.Tasks;
-using TicTacToe.Client.Networking;
+﻿using TicTacToe.Client.Networking;
 
 namespace TicTacToe.Client
 {
@@ -9,6 +8,8 @@ namespace TicTacToe.Client
         {
             TcpGameClient tcpGameClient = new TcpGameClient();
             await tcpGameClient.Connect();
+
+            Console.ReadLine();
         }
     }
 }

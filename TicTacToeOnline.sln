@@ -9,6 +9,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicTacToe.Server", "TicTacT
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicTacToe.Core", "TicTacToe.Core\TicTacToe.Core.csproj", "{52F53328-AB4B-4A64-830B-FFB727C8EE1E}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicTacToe.Shared", "TicTacToe.Shared\TicTacToe.Shared.csproj", "{BCF560B4-B4D6-4710-92EC-3C95D8B55DE5}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -55,6 +57,18 @@ Global
 		{52F53328-AB4B-4A64-830B-FFB727C8EE1E}.Release|x64.Build.0 = Release|Any CPU
 		{52F53328-AB4B-4A64-830B-FFB727C8EE1E}.Release|x86.ActiveCfg = Release|Any CPU
 		{52F53328-AB4B-4A64-830B-FFB727C8EE1E}.Release|x86.Build.0 = Release|Any CPU
+		{BCF560B4-B4D6-4710-92EC-3C95D8B55DE5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BCF560B4-B4D6-4710-92EC-3C95D8B55DE5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BCF560B4-B4D6-4710-92EC-3C95D8B55DE5}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{BCF560B4-B4D6-4710-92EC-3C95D8B55DE5}.Debug|x64.Build.0 = Debug|Any CPU
+		{BCF560B4-B4D6-4710-92EC-3C95D8B55DE5}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{BCF560B4-B4D6-4710-92EC-3C95D8B55DE5}.Debug|x86.Build.0 = Debug|Any CPU
+		{BCF560B4-B4D6-4710-92EC-3C95D8B55DE5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BCF560B4-B4D6-4710-92EC-3C95D8B55DE5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BCF560B4-B4D6-4710-92EC-3C95D8B55DE5}.Release|x64.ActiveCfg = Release|Any CPU
+		{BCF560B4-B4D6-4710-92EC-3C95D8B55DE5}.Release|x64.Build.0 = Release|Any CPU
+		{BCF560B4-B4D6-4710-92EC-3C95D8B55DE5}.Release|x86.ActiveCfg = Release|Any CPU
+		{BCF560B4-B4D6-4710-92EC-3C95D8B55DE5}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

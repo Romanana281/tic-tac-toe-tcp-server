@@ -2,6 +2,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\TicTacToe.Core\TicTacToe.Core.csproj" />
+    <ProjectReference Include="..\TicTacToe.Shared\TicTacToe.Shared.csproj" />
   </ItemGroup>
 
   <PropertyGroup>

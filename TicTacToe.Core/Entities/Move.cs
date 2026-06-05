@@ -2,7 +2,7 @@ namespace TicTacToe.Core.Entities
 {
     public class Move
     {
-        public Player? PlayerID { get; set; }
+        public Guid PlayerID { get; set; }
 
         public int Row { get; set; }
 

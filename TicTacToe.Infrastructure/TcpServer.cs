@@ -1,7 +1,6 @@
 using System.Net;
 using System.Net.Sockets;
-using System.Text;
-using System.Threading.Tasks;
+using TicTacToe.Shared;
 
 namespace TicTacToe.Infrastructure
 {
@@ -30,7 +29,7 @@ namespace TicTacToe.Infrastructure
             await AcceptClients();
         }
 
-        public async Task Stop()
+        public void Stop()
         {
             _isRunning = false;
             Console.WriteLine("Stopping server...");
@@ -83,8 +82,11 @@ namespace TicTacToe.Infrastructure
 
                 while (_isRunning)
                 {
-                    byte[] requestData = Encoding.UTF8.GetBytes("test");
-                    await stream.WriteAsync(requestData);
+                    Message? request = await MessageReceiver.ReadAsync(stream);
+                    if (request == null) break;
+
+                    Message response = MessageHandler.Handle(request);
+                    await MessageSender.SendAsync(stream, response);
                 }
             }
             catch (Exception ex)

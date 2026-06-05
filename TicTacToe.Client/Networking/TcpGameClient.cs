@@ -1,5 +1,8 @@
 using System.Net.Sockets;
 using System.Text;
+using System.Text.Json;
+using TicTacToe.Shared;
+using TicTacToe.Shared.Enums;
 
 namespace TicTacToe.Client.Networking
 {
@@ -24,6 +27,7 @@ namespace TicTacToe.Client.Networking
                 _stream = new(_clientSocket);
                 Console.WriteLine($"Connection to {_clientSocket.RemoteEndPoint} established");
 
+                await Send();
                 _ = StartListening();
             }
             catch (SocketException)
@@ -32,7 +36,7 @@ namespace TicTacToe.Client.Networking
             }
         }
 
-        internal async Task Disconnect()
+        internal void Disconnect()
         {
             _isRunning = false;
             _clientSocket.Close();
@@ -51,6 +55,7 @@ namespace TicTacToe.Client.Networking
 
                     string message = Encoding.UTF8.GetString(data, 0, bytes);
 
+                    Console.WriteLine(message);
                 }
                 catch (Exception ex)
                 {
@@ -62,6 +67,15 @@ namespace TicTacToe.Client.Networking
         private async Task Send()
         {
 
+            string json = JsonSerializer.Serialize(new Message
+            {
+                Type = MessageType.Error,
+                Payload = "test"
+            });
+
+            byte[] message = Encoding.UTF8.GetBytes(json);
+
+            await _stream.WriteAsync(message);
         }
     }
 }
